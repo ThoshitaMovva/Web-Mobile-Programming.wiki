@@ -10,18 +10,19 @@ Sai Kumar - 33
 Thoshita Movva - 23
 
 ### **INTRODUCTION:**
- These are applications developed to be used on a particular platform or operating system such as Android, iOS etc.They are also built using the specific Integrated Development Environment (IDE) for the given operating systems, such as Android Studio for Android Apps and XCode for iOS Apps.
+There are applications developed to be used on a particular platform or operating system such as Android, iOS etc. They are also built using the specific Integrated Development Environment (IDE) for the given operating systems, such as Android Studio for Android Apps and XCode for iOS Apps. For this Lab assignment we have developed a mobile application using Android Studio.
 
 ### **OBJECTIVE:**
-The main objective is to Create a messaging app having the following features namely Service, Storage, Layout and UI/UX Design. 
+The main objective of this Lab is to develop a messaging app similar to WhatsAPP having features to setup profile, chat, make audio/video call, conversation in group, broadcast attachments or messages and track the history of all the features.
 
 ### **APPROACH:**
-To develop this application we have created new android project and added different components for different features. We used Android studio for Java programming for backend 
+To develop this application we have created new android project and added different activities for different screens. We used explicit and implicit intent to navigate between activities and to use hardware features like camera, file attachments, photos selection from Gallery, microphone. For storage we are using Firebase real time database. 
+
 ### **WORKFLOW:**
 
 In Messaging application, the user will have to register using sign up page. A second screen presents a platform to exchange messages and it provides space to redirect to calls, user profiles, contacts with different screens. The next screen controls user interaction with the sub features like individual calls, group calls, group chats, avatars, user authentication, contacts which will be imported from address book and users profiles.
 
-This application has different components:
+This application has different activities:
 
 **Register:**
 
