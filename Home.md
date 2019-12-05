@@ -127,5 +127,5 @@ By developing this application we get a hands on experience on making responsive
 **Video Link:**
 
 
-**Github Link:**
+**Github Link:** https://github.com/saikumarreddys/Web-Mobile-Programming/tree/master/WebLab2
 
