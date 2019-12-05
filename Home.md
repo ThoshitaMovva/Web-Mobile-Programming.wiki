@@ -72,7 +72,7 @@ User will be import contacts from phone and see their contacts present in their 
 
 This is the home page of app which displays list of users with whom user has communicated. It will display the name, profile picture, time of last message and count of unread messages.
 
-![](https://github.com/ThoshitaMovva/Web-Mobile-Programming/blob/master/Web%20Lab2%20Screenshots%20(3)/Web%20Lab2%20Screenshots/Home%20Screen.PNG?raw=true)
+![](https://github.com/ThoshitaMovva/Web-Mobile-Programming/blob/master/Web%20Lab2%20Screenshots%20(3)/Web%20Lab2%20Screenshots/chat_screen.png)
 
 **Personal Chat :**
 
